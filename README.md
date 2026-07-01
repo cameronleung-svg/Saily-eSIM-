@@ -21,6 +21,8 @@
 4. **向下滑动**：在抵用金页面向下滚动找到兑换区域。
 5. **输入礼券码**：在 Saily 礼券输入框中填入推荐码 `CAMERO0588` 并点击提交。
 6. **成功获得优惠券**：折扣会自动应用到你的下一笔订单中。
+7. <img width="1920" height="1080" alt="IMG_3143" src="https://github.com/user-attachments/assets/ee566630-a557-4685-8ab8-9cea273f0d83" />
+<img width="900" height="506" alt="IMG_3144" src="https://github.com/user-attachments/assets/355374c7-6222-40e5-a494-32d9d91d19e9" />
 
 ### 第二步：选购美号套餐
 7. **探索号码**：返回主页，点击 **「探索电话号码」** 按钮。
@@ -29,11 +31,15 @@
 10. **向下滑动**：在目的地列表中向下滚动寻找。
 11. **选择「中国」**：在所有目的地中找到并勾选 **「中国」**（用于在本地接打电话和收发短信）。
 12. **选择 30分钟 套餐**：勾选最具性价比的 **「30分钟 + 30短信 / 30天」** 套餐（原价约 US$1.99）。
+<img width="1920" height="1080" alt="IMG_3145" src="https://github.com/user-attachments/assets/241227cc-1f9c-4e28-8a18-10fae075d0e3" />
+<img width="1920" height="1080" alt="IMG_3146" src="https://github.com/user-attachments/assets/b687277b-7d53-487f-83f4-750ab1df079d" />
 
 ### 第三步：叠加优惠并支付
 13. **勾选低佣金/抵用金**：在结账页面底部的“订单汇总”处，打开 **「使用抵用金支付 US$1.99」** 的开关。
 14. **确认最终价**：优惠券与抵用金扣减后，确认总计（Total）仅需 **US$0.60**。
 15. **支付成功**：点击 **「购买方式： Pay」** 或使用信用卡完成极速支付。
+<img width="900" height="506" alt="IMG_3147" src="https://github.com/user-attachments/assets/33a1c105-17bc-4371-87bb-04eee1d263a7" />
+
 
 ### 第四步：实名认证与 eSIM 激活
 16. **身份验证**：购买成功后，点击 **「验证您的身份」** 以启用电话号码。
@@ -43,12 +49,15 @@
 20. **安装在其他设备**：如需在其他设备或 eSIM 芯片上使用，请勾选 **「在别人的设备上」**（通常用于儿童或不想创建新账号的用户）。
 21. **扫描 eSIM 安装二维码**：系统会生成专用的 eSIM 安装**二维码**，用目标设备扫描它并按照屏幕指引进行下步操作。
 22. **大功告成**：成功获得并激活你的专属美国手机号（+1 号段）！
+<img width="1920" height="1080" alt="IMG_3148" src="https://github.com/user-attachments/assets/8bd8e8ac-7142-4204-a201-5af14c440537" />
+<img width="1920" height="1080" alt="IMG_3149" src="https://github.com/user-attachments/assets/c0a8dff0-f8e0-40d0-b084-31459df63218" />
+<img width="1920" height="1080" alt="IMG_3150" src="https://github.com/user-attachments/assets/30224baa-11fd-4567-982e-34f4c5eb4467" />
 
 ---
 
 ## 📝 避坑与保号小贴士
 * **如何长期保号**：建议在订单完成后，进入设置开启**自动充值/自动续费**功能。每个月仅需不到 1 美元，就能稳定持有这个美国号码。
-* **无缝接收验证码**：由于购买时目的地选择了“中国”的通话短信包，在大陆地区无需借助特殊网络即可直接无缝接收各种海外平台（如 OpenAI、Telegram 等）的验证码。
+* **无缝接收验证码**：由于购买时目的地选择了“中国”的通话短信包，在大陆地区无需借助特殊网络即可直接无缝接收各种海外平台（如 PayPal、OpenAI、Telegram 等）的验证码。
 
 ---
 
